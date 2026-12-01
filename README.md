@@ -1,2 +1,2 @@
-# Intent-Privacy
-Privacy policy for the Intent Chrome extension.
+# WhyHere-Privacy
+Privacy policy for the WhyHere Chrome extension.
